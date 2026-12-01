@@ -67,6 +67,7 @@ paginate: 6
 paginate_path: "/blog/page:num/"
 plugins: 
   - jekyll-paginate
+  - jekyll-redirect-from
 
 permalink: pretty
 markdown: kramdown

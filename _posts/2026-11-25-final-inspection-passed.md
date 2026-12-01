@@ -1,7 +1,9 @@
 ---
 layout: post
 title:  "Final Inspection Passed"
-date:   2026-12-01
+date:   2026-11-25 10:00:00 -0800
+redirect_from:
+  - /2026/12/01/final-inspection-passed/
 featured_image: 2026-12-orcas-dusk-wide.jpg
 featured_image_alt: "498 Orcas at dusk, lights on, with the town, beach, and Morro Rock under a pink and blue sky"
 tags: [Rehab]
