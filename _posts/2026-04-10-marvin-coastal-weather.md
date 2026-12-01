@@ -10,7 +10,7 @@ Guess who I got to meet today? Marvin, the original owner and builder of this be
 
 What a gem!
 
-![Marvin](http://www.498orca.com/images/posts/marvin.jpg)
+![Marvin](https://www.498orca.com/images/posts/marvin.jpg)
 
 We finished up the poly wrap removal. Oh the wrap! It was quite a process. Many neighbors stopped by to thank us. 
 

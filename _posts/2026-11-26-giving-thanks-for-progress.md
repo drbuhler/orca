@@ -17,7 +17,7 @@ We're in the final push at 498 Orcas. The gutters went in on Nov 25.
 
 <figure class="full-width"><img src="/images/posts/2026-11-orcas-new-staircase.jpg" alt="New staircase with light wood-look treads and a natural wood handrail against a white wall, stone-look tile floor at the bottom" style="max-width:440px;width:100%;display:block;margin:0 auto;" /><figcaption class="caption-text">The new staircase.</figcaption></figure>
 
-The city wanted us to include returns, so our master carpenter whipped these up in a late-night session. Here's a close-up of the metered white oak corner.
+The city wanted us to include returns, so our master carpenter whipped these up in a late-night session. Here's a close-up of the mitered white oak corner.
 
 <figure class="full-width"><img src="/images/posts/2026-11-orcas-white-oak-miter.jpg" alt="Close-up of a light white oak board with a mitered corner resting on a saw stand" style="max-width:440px;width:100%;display:block;margin:0 auto;" /><figcaption class="caption-text">A mitered white oak corner.</figcaption></figure>
 
