@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Coming Soon!"
-date:   2026-12-01 13:30:00 -0800
+date:   2026-12-01 13:00:00 -0800
 featured_image: 2026-12-orcas-house-day.jpg
 featured_image_alt: "498 Orcas in daylight, with Morro Rock, the town, and the ocean under a blue sky"
 tags: [Rehab]
