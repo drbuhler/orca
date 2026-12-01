@@ -9,8 +9,6 @@ We're in the final push at 498 Orcas. The gutters went in on Nov 25.
 
 **The scaffolding came down,** so you can see the whole house again, and with the new paint, it looks slick.
 
-{% include image_full.html imageurl="/images/posts/2026-11-orcas-front-street-view.jpg" title="Two people smiling in front of the beige house with a ladder leaning on it, the street and ocean behind them" caption="The house from the street, no scaffolding in sight." %}
-
 **The flooring took longer than expected** because there are so many interesting angles, but this is the dining room, looking immaculate with a beautiful view of the hills.
 
 <figure class="full-width"><img src="/images/posts/2026-11-orcas-living-room-windows-flooring.jpg" alt="Dining room corner with tall white-framed windows looking out on green hills and wide light wood-look flooring below" style="max-width:440px;width:100%;display:block;margin:0 auto;" /><figcaption class="caption-text">The dining room, with a view of the hills.</figcaption></figure>
