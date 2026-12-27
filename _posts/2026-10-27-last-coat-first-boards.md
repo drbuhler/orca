@@ -1,7 +1,9 @@
 ---
 layout: post
 title:  "Last Coat, First Boards"
-date:   2026-11-03
+date:   2026-10-27 10:00:00 -0700
+redirect_from:
+  - /2026/11/03/last-coat-first-boards/
 tags: [Rehab]
 ---
 
