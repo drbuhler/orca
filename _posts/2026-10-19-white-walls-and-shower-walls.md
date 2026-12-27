@@ -1,7 +1,9 @@
 ---
 layout: post
 title:  "White Walls and Shower Walls"
-date:   2026-10-26
+date:   2026-10-19 10:00:00 -0700
+redirect_from:
+  - /2026/10/26/white-walls-and-shower-walls/
 featured_image: 2026-10-orcas-interior-white-walls.jpg
 featured_image_alt: "Interior room with painted walls, skylights in the ceiling, and windows along the back wall"
 tags: [Rehab]

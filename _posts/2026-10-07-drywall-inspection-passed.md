@@ -1,7 +1,9 @@
 ---
 layout: post
 title:  "Drywall Inspection Passed"
-date:   2026-10-14
+date:   2026-10-07 10:00:00 -0700
+redirect_from:
+  - /2026/10/14/drywall-inspection-passed/
 featured_image: 2026-10-orcas-drywall-corner-window.jpg
 featured_image_alt: "Drywall hung around the big corner window at 498 Orcas"
 tags: [Rehab]

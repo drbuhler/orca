@@ -1,7 +1,9 @@
 ---
 layout: post
 title:  "Cabinets In, Purple Doors Out"
-date:   2026-11-10
+date:   2026-11-03 10:00:00 -0800
+redirect_from:
+  - /2026/11/10/cabinets-in-purple-doors-out/
 tags: [Rehab]
 ---
 
